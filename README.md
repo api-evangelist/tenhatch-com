@@ -112,13 +112,14 @@ Which operations an agent can call, which act, and which need a human in the loo
 
 - [Tenhatch Agentic Access](https://apis.io/agentic-access/tenhatch-com/tenhatch-com-agentic-access/)
 
-#### JSON Schema (10)
+#### JSON Schema (11)
 
 The data models the API reads and writes.
 
 - [Account](https://apis.io/schemas/tenhatch-com/tenhatch-com-account/)
 - [AnalyzeResponse](https://apis.io/schemas/tenhatch-com/tenhatch-com-analyze-response/)
 - [ApiKeySummary](https://apis.io/schemas/tenhatch-com/tenhatch-com-api-key-summary/)
+- [BuyCreditsInput](https://apis.io/schemas/tenhatch-com/tenhatch-com-buy-credits-input/)
 - [CheckResponse](https://apis.io/schemas/tenhatch-com/tenhatch-com-check-response/)
 - [CreateApiKeyResponse](https://apis.io/schemas/tenhatch-com/tenhatch-com-create-api-key-response/)
 - [EmployerFilingsInput](https://apis.io/schemas/tenhatch-com/tenhatch-com-employer-filings-input/)
@@ -195,23 +196,23 @@ Links to the company's own pages. This repository publishes no copy of their spe
 
 ## API Evangelist rating
 
-**Kin Score 63.2** — strong · rubric 0.45.0 · scored 2026-12-30
+**Kin Score 58.6** — strong · rubric 0.45.0 · scored 2026-12-30
 
 | Facet | Score |
 |---|---|
 | Discoverability | 76.7 |
-| Contract quality | 63.3 |
-| Contract governance | 79.1 |
-| Operational transparency | 55.2 |
-| Developer ergonomics | 41.2 |
-| Access clarity | 57.9 |
+| Contract quality | 66.9 |
+| Contract governance | 35.6 |
+| Operational transparency | 57.1 |
+| Developer ergonomics | 36.6 |
+| Access clarity | 59.6 |
 
-**Agent readiness 46.4** — agent-native
+**Agent readiness 41.5** — agent-native
 
 | Agent-readiness dimension | Result |
 |---|---|
 | Spec Presence | yes |
-| Agentic Access | unknown |
+| Agentic Access | derived (partial credit) |
 | Reversibility Documented | — |
 | MCP Server | documented (partial credit) |
 | Auth Clarity | bearer (partial credit) |
